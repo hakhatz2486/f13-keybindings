@@ -30,6 +30,9 @@ F13 & .::Send("{Blind}!{Right}") ; Alt + →: 次のページ
 ; メディア
 F13 & [::Send("{Volume_Up}")
 F13 & ]::Send("{Volume_Down}")
+; JIS配列では+はShift+;にあるため、;キーに割り当てる。;は行内コメントの開始と解釈されるので`でエスケープする
+F13 & `;::Send("{Volume_Up}")  ; 音量を上げる
+F13 & -::Send("{Volume_Down}") ; 音量を下げる
 F13 & WheelUp:: SoundSetVolume("+4")   ; 音量を上げる
 F13 & WheelDown:: SoundSetVolume("-4") ; 音量を下げる
 F13 & m::Send("{Volume_Mute}")      ; ミュート切り替え
